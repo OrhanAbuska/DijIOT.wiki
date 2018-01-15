@@ -7,10 +7,15 @@ Issuance of Asset Certificates (Token), provides an open and transparent platfor
 Improved Ethereum through Asset-Backed Security
 Crowdsale Project
 Token	Crowdsale time
+
 (Period - 1) : 12018-05-01 to 12019-05-01 (30% discount)
+
 (Period - 2) : 12019-05-02 to 12020-12-31 (20% discount)
+
 (Period - 3) : 12021-01-01 to 12022-12-31 (10% discount)
+
 (Period - 4) : 12023-01-01 - Ongoing
+
 
 Road Map
 See Road Map for more details.
