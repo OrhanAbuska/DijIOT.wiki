@@ -1,0 +1,64 @@
+_Abstract_
+
+As Dijital Rönesans we're completely aware about the current world situation. And also we have a lot of information about financial world based on FIAT currencies. These Financial World effects our politics, locally and globally. 
+
+**Issues - **
+
+A Review of 12 thousand years of Financial Transactions...
+
+As Dijital Rönesans, We're coding a new type of blockchain mechanism by crossing the blocks (4C protocol). However our mentality based on whole financial history. Since then we are using a different type of date criteria. 
+
+"Humans have existed for millions of years, as part of nature. But then something changed and in an incredibly short amount of time we terraformed this planet and designed it to fit our needs. 
+
+"The international banking system is an enigma. There are more than 30,000 different banks worldwide and they hold unbelievable amounts of assets. The top 10 banks alone account for roughly 25 Trillion (25000000000000) U.S. Dollars. Today banking can seem very complex, but originally, the idea was to make life simpler. 
+
+
+Let's turn back to the history. Once people were trading for example 10 kgs of gazelle but with 20 kgs of wheat seed. However to gain something from this transaction, they needed to solve a problem. What was the value of the meat against wheat. Because you can hunt a gazelle in 1 hour but to have wheats, you need to work a lot and wait patiently for 8-9 months. So they started to use the most common variable stuff from their ecosystem and ordinary stones, sea shells, tree barks, whale/shark theeth started to mean a value. However in this case this things was not so common in general and it was causing conflicts because you can not have shark teeth on an inland soil but you may use other stuff like pearl. 
+
+During Bronze age, people discovered metal. And gold, silver and bronze became a value because they were too rare but common and beatiful. However it has a few cons too. It was hard to carry it during vacations because of the weight, size, security and some other important reasons. 
+
+110th century Italy was the center of European trading. Merchants from all over the continent met to trade their goods. But there was one problem. Too many currencies in circulation. In Pisa, merchants had to deal with seven different types of coins and had to exchange their money constantly. This exchange business, which commonly took place outdoors on benches, is where we get the word "bank" from. It's from the word "banco", italian for bench. The dangers of traveling, counterfeit money and the difficulty of getting a loan got people thinking. It was time for a new business model. Pawn brokers started to give credit to businessmen, while Genoese merchants developed cashless payments. Networks of banks spread all over Europe handing out credit, even to the curch or European kings. 
+
+What about today? in a nutshell, banks are in the risk management business. This is a simplified version of the way it works. People keep their money in banks and receive a small amount of interest. The bank takes this money and lends it out at much higher interest rates. It's a calculated risk, because some of the leners will default on their credit. This process is essential for our economic system because it provides resources for people to buy things like houses, or for industry to expand their business and grow. So banks take funds that are unused by savers and turn them into funds society can use to do stuff. Other sources of income for banks include accepting saving deposits, the credit card business, buying and selling currencies, custodian business and cash management services.
+
+The main problem with banks nowadays is that a lot of them have abandoned their traditional role as providers of long term financial products in favour of short term gains that carry much higher risks. During the financial boom, most major banks adopted financial constructs that were barely comprehensible and did their own trading in a bid to make fast money and earn their executives and traders millions in bonuses. This was nothing short of gambling and damaged whole economies and societies. 
+
+Like back in 2008, when banks like Lehman Brothers gave credit to basically anyone who wanted to buy a house and thereby put the bank in extremely dangerous risk position. This lead to the collapse of the housing market in the US and parts of Europe and world, causing stock prices to plummet, which eventually lead to a global banking crisis and one of the largest financial crises in history. Hundreds of billions of dollars, euros or any other currency backed by this FIAT currencies just evaporated. Millions of people lost their jobs and lots of money. Most of the world's major banks had to pay billions in fines and bankers became some of the least trusted professionals. The US government and the European Union had to put together huge bailout packages to purchase bad assets and stop the banks from going bankrupt. New regulations were put into force to govern the banking business. Compulsory bank emergency funds were enforced to absorb shocks in event of another financial crisis. But, other pieces of though new legislation were succesfully blocked by the banking lobby.
+
+Today other models of providing financing are gaining ground fast, like new investment banks, that charge a yearly fee and do not get commisions on sales, thus providing the motivation to act in the best interests of their clients. Or credit unions: cooprative initiatives that were established in the 19th century to circumvent credit sharks.
+
+In a nutshell they provide the same financial services as banks, but focus on shared value rather than profit maximization. The self proclaimed goal is to help members create opportunities like starting small businesses, expanding farms or building family homes while investing back into communities. They are controlled by their members who also elect the board of directors democratically.
+
+Worldwide, credit union systems vary significantly, ranging from a handful of members to organizations worth several billion US Dollars an hundreds of thousands of members. The focus on benefits for their members impacts the risk credit unions are willing to take. Which explains why Credit Unions although also hurting, survived the last financial crisis way better than traditional banks. 
+
+Not to forget the explosion of crowdfunding in recent years. Asie from making awesome video games possible, platforms arose that enabled people to get loans from large groups of small investors, circumventing the bank as a midle man. But it also works for industry. Lots of new technology companies started out on Kickstarter or Indiegogo. The funding individual gets the satisfaction of being part of a bigger thing, and can invest in ideas they believe in. Whilst spreading the risk so widely, that if the project fails, the damage is limited. 
+
+And last but not least: Micro Credits. Lots of very small loans, mostly handed out in developping countries that help people escape poverty; people who were previously unable to get access to the money they needed to start a business because they weren't deemed worth the time. Nowadays, the granting of micro credits has evolved into a multi-billion dollar business. So, banking might not be up your street, but the bank's role of providing funds to people and businesses is crucial for our society and has to be done. Who will do it, and how it will be done in the future, is up for us to decice, though.
+
+For this reason Universal Basic Income is essential for our society. During this financial evolution, we decide to think completely rationalist and provide as much as solution as we can. An we will use   Calendar as our time and date criteria.
+
+One of our most outdated ideas is that most commonly used calendar in the world insists that we live in the year of 2018. This distorts our view of our own history and makes it harder to understand who we are as a species, and just how far we have come in an incredibly short amount of time. So, maybe it's time to choose a year 0 for humanity. A year 0 that truly represents us as a species an includes all cultures, financial methods etc. A year 0 that marks we we began building our own world on top of the old one.
+
+This is important because, 12000 years ago hundreds of humans came together in the in the hills soils of the legal nation where I living, The beatiful Anatolia. They were hunters and gatherers without the knowledge of agriculture or metalworking. All they had were tools made of stone and wood, but they built humanity's first big construction project... And according to the experts it was like a babies building the Burj Al Arab building with legos. 
+
+Yes it was 7000 years before the pyramids were built in Egypt. As far as we know, we're the first beings to awaken and completely take over a planet. The transition from hunting and gathering to farming and building, was so breathtakingly fast, that many of our ways of thinking about the world are no longer useful." This is also true for the financial system. During this transformation period, people started to interact eachother, learn and demand things. That drove people to trade and shop from eachother. However there was an issue. And this issue is still waiting for a solution. With CrossChained CryptoCurrency protocol, we are able to use blockchain in the heart of the all problems. 
+
+Let's pay attention to the recommendations and offers of Scientist Cesare Emiliani and start our Holocene Calendar with this information. Let's stop using Gregorian or any other non scientifically adoptable date system. Because our gains will be a wider perspective. This would drastically alter how we think about history, and all other datas in the history. And how it feels. Let's take a very brief look, and move through our new history, from our New Year 0.
+
+12000 years ago saw the beginning of the first construction project, kicking off our history. It would be in use for about 2000 years. It took nearly a millennium until Jericho, probably the first city on Earth, was founded in the year 1000 after the start of the human era. Progress was still very, very, slow at this point. Over the next 1000 years more and more permanent settlements appeared around the world. This was the times when sea shells were treated as a value. Evidence for trade over thousands of kilometers has been found from this period. Around 5 million humans were alive at this point in history, fewer than live in Istanbul's half population today.
+
+Technology advanced constantly, at a slow pace. Pottery became widespread. The first cultural communities appeared in Middle Asia, India, China, Anatolia and the Mesopotamia. Around the year 4000, 8000 years ago from today humans started to use metal for the first time. Learning to mix tin and copper And these were the good old Bronze Age times which kick-started what we know as the Bronze Age aroun the year 5000.
+
+The first proto-writing emerged, and the wheel was invented. In South America, the Chinchorro in Asia Turkic culture started to artificially mummify humans, 2000 years earlier than in Ancient Egypt. 
+
+The first high cultures began emerging around the year 7000. The Indus Valley Civilization, Ancient Egypt, The Minoans in Greece and the Sumerians in Mesopotamia. Stonehenge was built in Britain an the first dynasty in China began. These were when Chinese emperor decided to collect golds, silvers and precious metals and stones in the palace by giving simply a signed document which means IOU.
+
+Ötzi the Ice Man lived arount this time. What we consider history now started and things began picking up pace, as the world population rose to over 30 million.
+
+A number of new high cultures appeared around the world many writing down their legends. More and more cities were founded. In South America the Olmec culture emerged. Around this time, the Legendary Siege of Trow is happened, which is located in another Turkish city. 
+
+Soon after in the eastern mediterrenean in the fertile crescent, the bronze age ended in violence. And this was the end of the Lydians who found the Money concept. 
+
+Around the year 9500, what we consider Western Culture began. 100 years later, Rome destroyed Carthage, and became a dominant force in the world by power. However as we mentioned earlier, It was also the times when Banking concept founded.
+
+We believe this Blockchain technology is a chain in the evolutions finance block. And we're thinking to rewrite it from the start. So if we think about history as we do now, we are underplaying 10000 years of human grogress and development.
